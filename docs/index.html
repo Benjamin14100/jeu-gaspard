@@ -60,7 +60,7 @@ button:focus-visible{outline:4px solid #fff;outline-offset:2px}
 #gauge{position:absolute;right:calc(20px + var(--sr));bottom:calc(30px + var(--u) + var(--sb));width:calc(var(--u) - 8px);height:var(--u);display:flex;flex-direction:column-reverse;gap:5px}
 #gauge b{flex:1;border-radius:8px;border:3px solid rgba(255,255,255,.85);background:rgba(29,36,51,.5)}
 #gauge b.f{background:var(--sun)}
-#time{position:absolute;left:30%;right:30%;top:calc(16px + var(--st));height:16px;border-radius:99px;border:3px solid var(--ink);background:#fff;overflow:hidden}
+#time{position:absolute;left:30%;right:30%;top:calc(58px + var(--st));height:16px;border-radius:99px;border:3px solid var(--ink);background:#fff;overflow:hidden}
 #time i{display:block;height:100%;background:var(--coral);transform-origin:0 0}
 .panel{position:absolute;pointer-events:auto}
 #full{position:fixed;top:0;left:0;width:0;height:100vh;visibility:hidden}
@@ -91,6 +91,8 @@ h1{margin:0;font-size:clamp(28px,9vh,52px);line-height:1.05;color:#fff;-webkit-t
 #act button{min-height:52px;border-radius:16px;font-size:21px;display:flex;gap:6px;align-items:center;justify-content:center;padding:4px}
 #buy{background:var(--sun)}#buy:disabled{background:#e5dcc8;color:#776f60;cursor:default}
 #go{background:#1f9e5a;color:#fff}
+#score{position:absolute;left:50%;transform:translateX(-50%);top:calc(12px + var(--st));display:flex;align-items:center;gap:7px;background:var(--ink);color:#fff;border-radius:99px;padding:4px 14px;font-size:17px;white-space:nowrap}
+#score b{font-weight:400;font-size:24px;line-height:32px;min-width:34px;text-align:center;border-radius:9px;background:#1f6fe5}#score #sr{background:var(--coral)}
 #stars{position:absolute;left:calc(16px + var(--sl));top:calc(62px + var(--st));display:flex;gap:5px}
 #stars b{width:24px;height:24px;background:#fff;opacity:.55;clip-path:polygon(50% 0,63% 34%,100% 36%,71% 59%,81% 96%,50% 75%,19% 96%,29% 59%,0 36%,37% 34%)}
 #stars b.f{background:#2f7bff;opacity:1}
@@ -120,6 +122,7 @@ h1{margin:0;font-size:clamp(28px,9vh,52px);line-height:1.05;color:#fff;-webkit-t
   <div id="money" class="big"><i></i><span id="cash">0</span></div>
   <div id="dial" class="big"><b id="gear">1</b><div><span><i id="kmh">0</i> km/h</span><u><s id="rpm"></s></u></div></div>
   <div id="seek" class="big">? <span id="found">0/8</span></div>
+  <div id="score" class="big" hidden>Bleus <b id="sb">0</b><b id="sr">0</b> Rouges</div>
   <div id="stars" hidden><b></b><b></b><b></b></div>
   <div id="time" hidden><i></i></div>
   <button id="snd" aria-label="Son"><svg viewBox="0 0 24 24"><path d="M3 9v6h4l6 5V4L7 9zM16 8a5 5 0 0 1 0 8M18.500 5a9 9 0 0 1 0 14" stroke="#fff" stroke-width="2" stroke-linecap="round"/></svg></button>
